@@ -6,12 +6,10 @@ title: Campaign Standard 안내서
 breadcrumb-title: Campaign Standard 설명서
 nudge: true
 source-git-commit: 9e0971771221cdddebc96321268620557064b955
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1802'
 ht-degree: 100%
-
 ---
-
 # Adobe Campaign Standard 설명서 {#using}
 
 + [Campaign Standard 설명서](campaign-standard-home.md)
